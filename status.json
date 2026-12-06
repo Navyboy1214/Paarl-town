@@ -1,10 +1,13 @@
 [
-  {"name": "Sam", "current": "Routing priorities", "next": "Weekly review", "eta": "~45 min"},
-  {"name": "Mia", "current": "Triaging inbox", "next": "Draft replies", "eta": "~20 min"},
-  {"name": "Finn", "current": "Checking Garmin", "next": "Adjust session", "eta": "~15 min"},
-  {"name": "Faye", "current": "Reviewing charges", "next": "Update budget", "eta": "~30 min"},
-  {"name": "Nora", "current": "Cleaning tasks", "next": "Prioritise hub", "eta": "~25 min"},
-  {"name": "Chase", "current": "Checking clashes", "next": "Add shifts", "eta": "~10 min"},
-  {"name": "Adam", "current": "Admin coordination", "next": "File handoff", "eta": "~35 min"},
-  {"name": "Steve", "current": "Weekend brief", "next": "Update notes", "eta": "~20 min"}
+  {"name": "Sam", "current": "Team oversight; status setup", "next": "Monday plan 07:00", "eta": "Mon 7 Dec 07:00"},
+  {"name": "Nora", "current": "status.json synced", "next": "Daily Bot Status tidy", "eta": "Mon 7 Dec 06:45"},
+  {"name": "Adam", "current": "Team briefed on new rules", "next": "Weekly admin report to Sam", "eta": "Today 18:57"},
+  {"name": "Conner", "current": "Team briefed on new rules", "next": "Sunday input to Sam", "eta": "Today 21:00"},
+  {"name": "Mia", "current": "Open-items list sent to Adam", "next": "Mail afternoon run", "eta": "Today 17:00"},
+  {"name": "Chase", "current": "Waiting for phone to reconnect", "next": "Sport queue + 7-day catch-up", "eta": "When phone reconnects"},
+  {"name": "Fiona", "current": "None (iCloud signed out)", "next": "Daily attachment filing 18:07", "eta": "Today 18:07"},
+  {"name": "Faye", "current": "None", "next": "Daily money note", "eta": "Today 21:00"},
+  {"name": "Ben", "current": "None", "next": "Weekly business & tax note", "eta": "Today 18:00"},
+  {"name": "Finn", "current": "None", "next": "Weekly fitness check-in to Sam", "eta": "Today 17:37"},
+  {"name": "Steve", "current": "Routines switched to Sam digests", "next": "Evening results for Sam", "eta": "Today 20:30"}
 ]
