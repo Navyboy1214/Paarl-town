@@ -11,25 +11,31 @@
       position: absolute;
       top: 12px;
       left: 12px;
+      right: 12px;
       color: #f8fafc;
       font-family: system-ui, -apple-system, sans-serif;
       font-size: 14px;
       pointer-events: none;
-      text-shadow: 0 1px 3px #000;
+      text-shadow: 0 1px 4px #000;
+      background: rgba(0,0,0,0.55);
+      padding: 10px 14px;
+      border-radius: 10px;
+      line-height: 1.4;
+      max-width: 320px;
     }
   </style>
 </head>
 <body>
-  <div id="hud">Paarl Town</div>
+  <div id="hud">Paarl Town — tap a building or bot</div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script>
     const scene = new THREE.Scene();
     scene.background = new THREE.Color(0x020617);
-    scene.fog = new THREE.Fog(0x020617, 25, 70);
+    scene.fog = new THREE.Fog(0x020617, 30, 80);
 
-    const camera = new THREE.PerspectiveCamera(32, window.innerWidth / window.innerHeight, 0.1, 300);
-    camera.position.set(26, 20, 26);
-    camera.lookAt(0, 1.5, 0);
+    const camera = new THREE.PerspectiveCamera(30, window.innerWidth / window.innerHeight, 0.1, 400);
+    camera.position.set(28, 22, 28);
+    camera.lookAt(0, 2, 0);
 
     const renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setSize(window.innerWidth, window.innerHeight);
@@ -38,214 +44,265 @@
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     document.body.appendChild(renderer.domElement);
 
-    // Ground
     const ground = new THREE.Mesh(
-      new THREE.PlaneGeometry(60, 60),
-      new THREE.MeshStandardMaterial({ color: 0x0c1222, roughness: 0.95 })
+      new THREE.PlaneGeometry(70, 70),
+      new THREE.MeshStandardMaterial({ color: 0x0a0f1e, roughness: 0.95 })
     );
     ground.rotation.x = -Math.PI / 2;
     ground.receiveShadow = true;
     scene.add(ground);
 
-    // Roads
     const roadMat = new THREE.MeshStandardMaterial({ color: 0x1e293b });
-    const road1 = new THREE.Mesh(new THREE.PlaneGeometry(5, 28), roadMat);
-    road1.rotation.x = -Math.PI / 2;
-    road1.position.y = 0.03;
-    scene.add(road1);
-    const road2 = new THREE.Mesh(new THREE.PlaneGeometry(28, 5), roadMat);
-    road2.rotation.x = -Math.PI / 2;
-    road2.position.y = 0.03;
-    scene.add(road2);
+    const roadH = new THREE.Mesh(new THREE.PlaneGeometry(6, 32), roadMat);
+    roadH.rotation.x = -Math.PI / 2;
+    roadH.position.y = 0.04;
+    scene.add(roadH);
+    const roadV = new THREE.Mesh(new THREE.PlaneGeometry(32, 6), roadMat);
+    roadV.rotation.x = -Math.PI / 2;
+    roadV.position.y = 0.04;
+    scene.add(roadV);
 
-    function createBuilding(x, z, width, depth, height, wallColor, accentColor) {
+    const buildings = [];
+
+    function createFuturisticBuilding(x, z, w, d, h, baseColor, neonColor, name, url) {
       const group = new THREE.Group();
 
-      // Main body
       const body = new THREE.Mesh(
-        new THREE.BoxGeometry(width, height, depth),
-        new THREE.MeshStandardMaterial({ color: wallColor, roughness: 0.6 })
+        new THREE.BoxGeometry(w, h, d),
+        new THREE.MeshStandardMaterial({ color: baseColor, roughness: 0.4, metalness: 0.3 })
       );
-      body.position.y = height / 2;
+      body.position.y = h / 2;
       body.castShadow = true;
       body.receiveShadow = true;
       group.add(body);
 
-      // Roof
       const roof = new THREE.Mesh(
-        new THREE.BoxGeometry(width + 0.4, 0.3, depth + 0.4),
-        new THREE.MeshStandardMaterial({ color: 0x334155 })
+        new THREE.BoxGeometry(w + 0.3, 0.25, d + 0.3),
+        new THREE.MeshStandardMaterial({ color: 0x334155, metalness: 0.5 })
       );
-      roof.position.y = height + 0.15;
+      roof.position.y = h + 0.12;
       group.add(roof);
 
-      // Chimney on larger buildings
-      if (height > 3.5) {
-        const chimney = new THREE.Mesh(
-          new THREE.CylinderGeometry(0.25, 0.3, 1.2, 8),
-          new THREE.MeshStandardMaterial({ color: 0x475569 })
-        );
-        chimney.position.set(width * 0.3, height + 0.8, -depth * 0.2);
-        group.add(chimney);
-      }
+      const neonStrip = new THREE.Mesh(
+        new THREE.BoxGeometry(w - 0.4, 0.08, 0.15),
+        new THREE.MeshStandardMaterial({ color: neonColor, emissive: neonColor, emissiveIntensity: 1.2 })
+      );
+      neonStrip.position.set(0, h + 0.3, d / 2 - 0.1);
+      group.add(neonStrip);
 
-      // Glowing windows
-      const windowMat = new THREE.MeshStandardMaterial({
-        color: accentColor,
-        emissive: accentColor,
-        emissiveIntensity: 0.7
+      const edgeMat = new THREE.MeshStandardMaterial({ color: neonColor, emissive: neonColor, emissiveIntensity: 0.8 });
+      [-w/2 + 0.05, w/2 - 0.05].forEach(ex => {
+        const edge = new THREE.Mesh(new THREE.BoxGeometry(0.08, h * 0.7, 0.08), edgeMat);
+        edge.position.set(ex, h * 0.4, d / 2 + 0.02);
+        group.add(edge);
       });
-      const cols = Math.floor(width);
-      const rows = Math.floor(height / 0.9);
+
+      const winMat = new THREE.MeshStandardMaterial({ color: neonColor, emissive: neonColor, emissiveIntensity: 0.6 });
+      const cols = Math.max(2, Math.floor(w * 1.2));
+      const rows = Math.max(2, Math.floor(h * 0.8));
       for (let r = 0; r < rows; r++) {
         for (let c = 0; c < cols; c++) {
-          if (Math.random() > 0.35) {
-            const win = new THREE.Mesh(new THREE.PlaneGeometry(0.45, 0.55), windowMat);
+          if (Math.random() > 0.4) {
+            const win = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.5), winMat);
             win.position.set(
-              -width / 2 + 0.6 + c * 0.9,
-              0.7 + r * 0.9,
-              depth / 2 + 0.01
+              -w / 2 + 0.7 + c * (w - 0.8) / Math.max(1, cols - 1),
+              0.8 + r * 0.85,
+              d / 2 + 0.02
             );
             group.add(win);
           }
         }
       }
 
+      const sign = new THREE.Mesh(
+        new THREE.PlaneGeometry(w * 0.7, 0.5),
+        new THREE.MeshBasicMaterial({ color: neonColor })
+      );
+      sign.position.set(0, h * 0.65, d / 2 + 0.05);
+      group.add(sign);
+
       group.position.set(x, 0, z);
+      group.userData = { name, url, type: "building" };
       scene.add(group);
+      buildings.push(group);
       return group;
     }
 
-    // Buildings
-    createBuilding(-8, -6, 6, 5, 6, 0x1e3a8a, 0x60a5fa);   // HQ
-    createBuilding(7, 5, 3.5, 3.5, 3.2, 0x92400e, 0xfbbf24); // House
-    createBuilding(-4, 7, 3.2, 3, 2.8, 0x065f46, 0x34d399);  // House
-    createBuilding(8, -5, 4, 3.5, 3.5, 0x5b21b6, 0xa78bfa);  // Admin
-    createBuilding(-7, 3, 3, 3, 2.6, 0x9d174d, 0xf472b6);    // Mail
-    createBuilding(2, -7, 3.5, 3, 3, 0x0f766e, 0x2dd4bf);    // Extra
+    createFuturisticBuilding(-9, -7, 7, 5.5, 7, 0x1e3a8a, 0x60a5fa, "HQ · Sam", "https://www.notion.so");
+    createFuturisticBuilding(8, 6, 4, 4, 3.5, 0x7c2d12, 0xfbbf24, "Mail · Mia", "https://mail.google.com");
+    createFuturisticBuilding(-5, 8, 3.5, 3.5, 3, 0x065f46, 0x34d399, "Fitness · Finn", "https://connect.garmin.com");
+    createFuturisticBuilding(9, -6, 4.5, 4, 4, 0x5b21b6, 0xa78bfa, "Finance · Faye", "https://www.notion.so");
+    createFuturisticBuilding(-8, 3, 3.5, 3.5, 3, 0x9d174d, 0xf472b6, "Files · Fiona", "https://www.icloud.com");
+    createFuturisticBuilding(3, -8, 4, 3.5, 3.2, 0x0f766e, 0x2dd4bf, "Sport · Steve", "https://www.sofascore.com");
+    createFuturisticBuilding(1, 5, 3.5, 3, 2.8, 0x1e40af, 0x38bdf8, "Calendar · Chase", "https://www.icloud.com/calendar");
 
-    // Better trees
     function createTree(x, z, scale = 1) {
       const trunk = new THREE.Mesh(
-        new THREE.CylinderGeometry(0.2 * scale, 0.28 * scale, 1.6 * scale, 8),
+        new THREE.CylinderGeometry(0.18 * scale, 0.25 * scale, 1.5 * scale, 8),
         new THREE.MeshStandardMaterial({ color: 0x3f3f46 })
       );
-      trunk.position.set(x, 0.8 * scale, z);
+      trunk.position.set(x, 0.75 * scale, z);
       trunk.castShadow = true;
       scene.add(trunk);
-
       const foliage = new THREE.Mesh(
-        new THREE.ConeGeometry(1.4 * scale, 2.6 * scale, 8),
+        new THREE.ConeGeometry(1.3 * scale, 2.4 * scale, 7),
         new THREE.MeshStandardMaterial({ color: 0x14532d })
       );
-      foliage.position.set(x, 2.3 * scale, z);
+      foliage.position.set(x, 2.1 * scale, z);
       foliage.castShadow = true;
       scene.add(foliage);
     }
-    [[-12, 1], [-11, 5], [12, 3], [11, -7], [-5, -9], [4, 9], [13, 6], [-13, -2], [0, -10], [9, 8]].forEach(([x, z]) => createTree(x, z, 0.9 + Math.random() * 0.4));
+    [[-14, 2], [-13, 6], [14, 4], [13, -8], [-6, -10], [5, 10], [15, 7], [-15, -3], [2, -12], [10, 9], [-2, 11]].forEach(([x, z]) => createTree(x, z, 0.85 + Math.random() * 0.4));
 
-    // Better bots
     const bots = [];
-    function createBot(x, z, color, name) {
+    function createBot(x, z, color, name, status) {
       const group = new THREE.Group();
 
-      // Body
-      const body = new THREE.Mesh(
-        new THREE.CylinderGeometry(0.32, 0.38, 0.7, 12),
-        new THREE.MeshStandardMaterial({ color, roughness: 0.4, metalness: 0.3 })
+      const torso = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.28, 0.34, 0.65, 12),
+        new THREE.MeshStandardMaterial({ color, roughness: 0.35, metalness: 0.4 })
       );
-      body.position.y = 0.55;
-      body.castShadow = true;
-      group.add(body);
+      torso.position.y = 0.55;
+      torso.castShadow = true;
+      group.add(torso);
 
-      // Head
       const head = new THREE.Mesh(
-        new THREE.SphereGeometry(0.28, 16, 16),
-        new THREE.MeshStandardMaterial({ color: 0xf1f5f9, roughness: 0.3 })
+        new THREE.SphereGeometry(0.26, 16, 16),
+        new THREE.MeshStandardMaterial({ color: 0xe2e8f0, roughness: 0.25 })
       );
       head.position.y = 1.05;
       group.add(head);
 
-      // Eyes
-      const eyeMat = new THREE.MeshBasicMaterial({ color: 0x0ea5e9 });
-      const eyeL = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 8), eyeMat);
-      eyeL.position.set(-0.1, 1.08, 0.22);
-      group.add(eyeL);
-      const eyeR = eyeL.clone();
-      eyeR.position.x = 0.1;
-      group.add(eyeR);
+      const visor = new THREE.Mesh(
+        new THREE.BoxGeometry(0.32, 0.1, 0.05),
+        new THREE.MeshBasicMaterial({ color: 0x0ea5e9 })
+      );
+      visor.position.set(0, 1.08, 0.22);
+      group.add(visor);
 
-      // Arms
-      const armMat = new THREE.MeshStandardMaterial({ color: 0x64748b });
-      const armL = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.5), armMat);
-      armL.position.set(-0.42, 0.6, 0);
-      armL.rotation.z = 0.3;
+      const armMat = new THREE.MeshStandardMaterial({ color: 0x64748b, metalness: 0.3 });
+      const armL = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.48), armMat);
+      armL.position.set(-0.4, 0.62, 0);
+      armL.rotation.z = 0.25;
       group.add(armL);
       const armR = armL.clone();
-      armR.position.x = 0.42;
-      armR.rotation.z = -0.3;
+      armR.position.x = 0.4;
+      armR.rotation.z = -0.25;
       group.add(armR);
 
+      const legL = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.4), armMat);
+      legL.position.set(-0.12, 0.2, 0);
+      group.add(legL);
+      const legR = legL.clone();
+      legR.position.x = 0.12;
+      group.add(legR);
+
       group.position.set(x, 0, z);
-      group.userData = { name, baseX: x, baseZ: z };
+      group.userData = { name, baseX: x, baseZ: z, status };
       scene.add(group);
       bots.push(group);
-      return group;
     }
 
-    createBot(0, 0, 0x3b82f6, "Sam");
-    createBot(3.5, -2.5, 0xec4899, "Mia");
-    createBot(-2.5, 2.5, 0x10b981, "Finn");
-    createBot(5.5, 2, 0x8b5cf6, "Faye");
-    createBot(-4.5, -1.5, 0xf59e0b, "Nora");
-    createBot(1.5, 4, 0x06b6d4, "Chase");
-    createBot(-1, -4, 0xef4444, "Adam");
+    createBot(0, 0, 0x3b82f6, "Sam", {
+      current: "Routing priorities",
+      next: "Weekly review with Conner",
+      eta: "~45 min"
+    });
+    createBot(4, -3, 0xec4899, "Mia", {
+      current: "Triaging inbox",
+      next: "Draft replies for Burgess",
+      eta: "~20 min"
+    });
+    createBot(-3, 3, 0x10b981, "Finn", {
+      current: "Checking Garmin data",
+      next: "Adjust Sunday session",
+      eta: "~15 min"
+    });
+    createBot(6, 2.5, 0x8b5cf6, "Faye", {
+      current: "Reviewing Discovery charges",
+      next: "Update monthly budget",
+      eta: "~30 min"
+    });
+    createBot(-5, -2, 0xf59e0b, "Nora", {
+      current: "Cleaning Notion tasks",
+      next: "Prioritise Fitness hub",
+      eta: "~25 min"
+    });
+    createBot(2, 5, 0x06b6d4, "Chase", {
+      current: "Checking calendar clashes",
+      next: "Add yacht shift blocks",
+      eta: "~10 min"
+    });
+    createBot(-1, -5, 0xef4444, "Adam", {
+      current: "Admin coordination",
+      next: "File handoff with Fiona",
+      eta: "~35 min"
+    });
+    createBot(7, -1, 0xf97316, "Steve", {
+      current: "Weekend fixtures brief",
+      next: "Update betting notes",
+      eta: "~20 min"
+    });
 
-    // Lighting
-    scene.add(new THREE.AmbientLight(0x1e293b, 0.5));
-    const moon = new THREE.DirectionalLight(0xe0e7ff, 0.85);
-    moon.position.set(20, 30, 15);
+    scene.add(new THREE.AmbientLight(0x1e293b, 0.45));
+    const moon = new THREE.DirectionalLight(0xe0e7ff, 0.9);
+    moon.position.set(25, 35, 18);
     moon.castShadow = true;
     moon.shadow.mapSize.set(2048, 2048);
     scene.add(moon);
 
-    const hqGlow = new THREE.PointLight(0x3b82f6, 1.5, 30);
-    hqGlow.position.set(-7, 4, -5);
-    scene.add(hqGlow);
-    const warmLight = new THREE.PointLight(0xf59e0b, 0.8, 20);
-    warmLight.position.set(6, 2.5, 4);
+    const hqLight = new THREE.PointLight(0x3b82f6, 1.8, 35);
+    hqLight.position.set(-8, 5, -6);
+    scene.add(hqLight);
+    const warmLight = new THREE.PointLight(0xf59e0b, 0.9, 22);
+    warmLight.position.set(7, 3, 5);
     scene.add(warmLight);
 
-    // Animation
     function animate() {
       requestAnimationFrame(animate);
       const t = performance.now() * 0.001;
 
       bots.forEach((bot, i) => {
-        // Gentle wandering
-        bot.position.x = bot.userData.baseX + Math.sin(t * 0.4 + i) * 1.2;
-        bot.position.z = bot.userData.baseZ + Math.cos(t * 0.35 + i * 0.7) * 1.0;
-        bot.rotation.y = Math.sin(t * 0.5 + i) * 0.5;
-        // Slight bob
-        bot.position.y = Math.sin(t * 2 + i) * 0.05;
+        bot.position.x = bot.userData.baseX + Math.sin(t * 0.35 + i) * 1.4;
+        bot.position.z = bot.userData.baseZ + Math.cos(t * 0.3 + i * 0.8) * 1.1;
+        bot.rotation.y = Math.sin(t * 0.4 + i) * 0.6;
+        bot.position.y = Math.sin(t * 1.8 + i) * 0.04;
       });
 
       renderer.render(scene, camera);
     }
     animate();
 
-    // Tap to identify
     const raycaster = new THREE.Raycaster();
     const pointer = new THREE.Vector2();
+    const hud = document.getElementById("hud");
+
     renderer.domElement.addEventListener("pointerdown", (e) => {
       const rect = renderer.domElement.getBoundingClientRect();
       pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
       pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
       raycaster.setFromCamera(pointer, camera);
-      const intersects = raycaster.intersectObjects(bots, true);
-      if (intersects.length) {
-        const bot = intersects[0].object.parent;
-        document.getElementById("hud").textContent = bot.userData.name;
+
+      const buildingHits = raycaster.intersectObjects(buildings, true);
+      if (buildingHits.length) {
+        const building = buildingHits[0].object.parent;
+        if (building.userData.url) {
+          hud.innerHTML = `<strong>${building.userData.name}</strong><br>Opening…`;
+          window.open(building.userData.url, "_blank");
+          return;
+        }
+      }
+
+      const botHits = raycaster.intersectObjects(bots, true);
+      if (botHits.length) {
+        const bot = botHits[0].object.parent;
+        const s = bot.userData.status;
+        hud.innerHTML = `
+          <strong>${bot.userData.name}</strong><br>
+          Now: ${s.current}<br>
+          Next: ${s.next}<br>
+          ETA: ${s.eta}
+        `;
       }
     });
 
