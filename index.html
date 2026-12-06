@@ -5,80 +5,157 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
   <title>Paarl Town</title>
   <style>
-    body { margin: 0; background: #0a0e27; overflow: hidden; }
+    body { margin: 0; background: #050816; overflow: hidden; font-family: system-ui, sans-serif; }
     canvas { display: block; }
+    #info {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      color: #e2e8f0;
+      font-size: 14px;
+      pointer-events: none;
+      text-shadow: 0 1px 2px #000;
+    }
   </style>
 </head>
 <body>
+  <div id="info">Paarl Town — tap a bot</div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script>
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x0a0e27);
+    scene.background = new THREE.Color(0x050816);
+    scene.fog = new THREE.Fog(0x050816, 30, 60);
 
-    const camera = new THREE.PerspectiveCamera(45, window.innerWidth / window.innerHeight, 0.1, 1000);
-    camera.position.set(12, 12, 12);
+    const camera = new THREE.PerspectiveCamera(40, window.innerWidth / window.innerHeight, 0.1, 200);
+    camera.position.set(18, 16, 18);
     camera.lookAt(0, 0, 0);
 
     const renderer = new THREE.WebGLRenderer({ antialias: true });
     renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     document.body.appendChild(renderer.domElement);
 
     // Ground
-    const ground = new THREE.Mesh(
-      new THREE.PlaneGeometry(20, 20),
-      new THREE.MeshStandardMaterial({ color: 0x1a2238 })
-    );
+    const groundGeo = new THREE.PlaneGeometry(40, 40);
+    const groundMat = new THREE.MeshStandardMaterial({ color: 0x0f172a, roughness: 0.9 });
+    const ground = new THREE.Mesh(groundGeo, groundMat);
     ground.rotation.x = -Math.PI / 2;
     scene.add(ground);
 
-    // Simple buildings
-    function makeBuilding(x, z, color, height = 2) {
-      const geo = new THREE.BoxGeometry(2, height, 2);
-      const mat = new THREE.MeshStandardMaterial({ color });
+    // Path
+    const pathGeo = new THREE.PlaneGeometry(3, 16);
+    const pathMat = new THREE.MeshStandardMaterial({ color: 0x1e293b });
+    const path = new THREE.Mesh(pathGeo, pathMat);
+    path.rotation.x = -Math.PI / 2;
+    path.position.y = 0.01;
+    scene.add(path);
+
+    function makeBuilding(x, z, w, d, h, color, emissive = 0x000000) {
+      const geo = new THREE.BoxGeometry(w, h, d);
+      const mat = new THREE.MeshStandardMaterial({ color, emissive, emissiveIntensity: 0.15, roughness: 0.6 });
       const mesh = new THREE.Mesh(geo, mat);
-      mesh.position.set(x, height / 2, z);
+      mesh.position.set(x, h / 2, z);
       scene.add(mesh);
+
+      // Roof accent
+      const roof = new THREE.Mesh(
+        new THREE.BoxGeometry(w + 0.2, 0.2, d + 0.2),
+        new THREE.MeshStandardMaterial({ color: 0x334155 })
+      );
+      roof.position.set(x, h + 0.1, z);
+      scene.add(roof);
       return mesh;
     }
 
-    makeBuilding(-4, -2, 0x3b82f6, 3);   // HQ
-    makeBuilding(3, 2, 0xf59e0b, 2);     // House
-    makeBuilding(-1, 4, 0x10b981, 2);    // Another house
+    // Buildings mapped to roles
+    makeBuilding(-6, -4, 4, 3.5, 4, 0x1d4ed8, 0x1e40af); // HQ (Sam / leadership)
+    makeBuilding(5, 3, 2.5, 2.5, 2.5, 0xd97706);         // House
+    makeBuilding(-2, 5, 2.5, 2.5, 2.2, 0x059669);        // House
+    makeBuilding(6, -3, 3, 2.5, 2.8, 0x7c3aed);          // Finance / admin
+    makeBuilding(-5, 3, 2.2, 2.2, 2, 0xdb2777);          // Mail / personal
 
-    // Bots (simple spheres for now)
+    // Trees
+    function makeTree(x, z) {
+      const trunk = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.15, 0.2, 1.2, 8),
+        new THREE.MeshStandardMaterial({ color: 0x44403c })
+      );
+      trunk.position.set(x, 0.6, z);
+      scene.add(trunk);
+      const leaves = new THREE.Mesh(
+        new THREE.ConeGeometry(1.1, 2.2, 8),
+        new THREE.MeshStandardMaterial({ color: 0x166534 })
+      );
+      leaves.position.set(x, 2, z);
+      scene.add(leaves);
+    }
+    [[-8, -1], [-7, 2], [8, 1], [7, -5], [-3, -6], [2, 6], [9, 4]].forEach(([x, z]) => makeTree(x, z));
+
+    // Bots
     const bots = [];
     function makeBot(x, z, color, name) {
-      const geo = new THREE.SphereGeometry(0.3, 16, 16);
-      const mat = new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.3 });
-      const mesh = new THREE.Mesh(geo, mat);
-      mesh.position.set(x, 0.3, z);
-      mesh.userData = { name };
-      scene.add(mesh);
-      bots.push(mesh);
-      return mesh;
+      const group = new THREE.Group();
+      const body = new THREE.Mesh(
+        new THREE.SphereGeometry(0.35, 16, 16),
+        new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.4 })
+      );
+      body.position.y = 0.4;
+      group.add(body);
+      const eye = new THREE.Mesh(
+        new THREE.SphereGeometry(0.08, 8, 8),
+        new THREE.MeshBasicMaterial({ color: 0xffffff })
+      );
+      eye.position.set(0.12, 0.5, 0.25);
+      group.add(eye);
+      group.position.set(x, 0, z);
+      group.userData = { name };
+      scene.add(group);
+      bots.push(group);
+      return group;
     }
 
     makeBot(0, 0, 0x60a5fa, "Sam");
-    makeBot(2, -1, 0xf472b6, "Mia");
-    makeBot(-2, 1, 0x34d399, "Finn");
+    makeBot(2.5, -1.5, 0xf472b6, "Mia");
+    makeBot(-1.5, 1.5, 0x34d399, "Finn");
+    makeBot(4, 1, 0xa78bfa, "Faye");
+    makeBot(-3, -2, 0xfbbf24, "Nora");
 
     // Lights
-    const ambient = new THREE.AmbientLight(0x404060, 1.5);
-    scene.add(ambient);
-    const dirLight = new THREE.DirectionalLight(0xffffff, 1);
-    dirLight.position.set(5, 10, 5);
-    scene.add(dirLight);
+    scene.add(new THREE.AmbientLight(0x404060, 1.2));
+    const moon = new THREE.DirectionalLight(0xc7d2fe, 0.8);
+    moon.position.set(10, 20, 10);
+    scene.add(moon);
+    const fill = new THREE.PointLight(0x3b82f6, 0.6, 30);
+    fill.position.set(-4, 3, -2);
+    scene.add(fill);
 
-    // Simple animation
+    // Simple idle movement
     function animate() {
       requestAnimationFrame(animate);
+      const t = Date.now() * 0.001;
       bots.forEach((bot, i) => {
-        bot.position.x += Math.sin(Date.now() * 0.001 + i) * 0.002;
-        bot.position.z += Math.cos(Date.now() * 0.001 + i) * 0.002;
+        bot.position.x += Math.sin(t + i) * 0.003;
+        bot.position.z += Math.cos(t * 0.8 + i) * 0.003;
+        bot.rotation.y = Math.sin(t + i) * 0.3;
       });
       renderer.render(scene, camera);
     }
     animate();
+
+    // Basic tap to show name
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    renderer.domElement.addEventListener("pointerdown", (e) => {
+      const rect = renderer.domElement.getBoundingClientRect();
+      pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+      pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+      raycaster.setFromCamera(pointer, camera);
+      const hits = raycaster.intersectObjects(bots, true);
+      if (hits.length) {
+        const bot = hits[0].object.parent;
+        document.getElementById("info").textContent = bot.userData.name || "Bot";
+      }
+    });
 
     window.addEventListener("resize", () => {
       camera.aspect = window.innerWidth / window.innerHeight;
