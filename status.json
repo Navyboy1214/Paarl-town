@@ -1,0 +1,10 @@
+[
+  {"name": "Sam", "current": "Routing priorities", "next": "Weekly review", "eta": "~45 min"},
+  {"name": "Mia", "current": "Triaging inbox", "next": "Draft replies", "eta": "~20 min"},
+  {"name": "Finn", "current": "Checking Garmin", "next": "Adjust session", "eta": "~15 min"},
+  {"name": "Faye", "current": "Reviewing charges", "next": "Update budget", "eta": "~30 min"},
+  {"name": "Nora", "current": "Cleaning tasks", "next": "Prioritise hub", "eta": "~25 min"},
+  {"name": "Chase", "current": "Checking clashes", "next": "Add shifts", "eta": "~10 min"},
+  {"name": "Adam", "current": "Admin coordination", "next": "File handoff", "eta": "~35 min"},
+  {"name": "Steve", "current": "Weekend brief", "next": "Update notes", "eta": "~20 min"}
+]
