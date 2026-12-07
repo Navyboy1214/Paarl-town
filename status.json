@@ -1,13 +1,68 @@
 [
-  {"name": "Sam", "current": "Team oversight; status setup", "next": "Monday plan 07:00", "eta": "Mon 7 Dec 07:00"},
-  {"name": "Nora", "current": "status.json synced", "next": "Daily Bot Status tidy", "eta": "Mon 7 Dec 06:45"},
-  {"name": "Adam", "current": "Team briefed on new rules", "next": "Weekly admin report to Sam", "eta": "Today 18:57"},
-  {"name": "Conner", "current": "Team briefed on new rules", "next": "Sunday input to Sam", "eta": "Today 21:00"},
-  {"name": "Mia", "current": "Open-items list sent to Adam", "next": "Mail afternoon run", "eta": "Today 17:00"},
-  {"name": "Chase", "current": "Waiting for phone to reconnect", "next": "Sport queue + 7-day catch-up", "eta": "When phone reconnects"},
-  {"name": "Fiona", "current": "None (iCloud signed out)", "next": "Daily attachment filing 18:07", "eta": "Today 18:07"},
-  {"name": "Faye", "current": "None", "next": "Daily money note", "eta": "Today 21:00"},
-  {"name": "Ben", "current": "None", "next": "Weekly business & tax note", "eta": "Today 18:00"},
-  {"name": "Finn", "current": "None", "next": "Weekly fitness check-in to Sam", "eta": "Today 17:37"},
-  {"name": "Steve", "current": "Routines switched to Sam digests", "next": "Evening results for Sam", "eta": "Today 20:30"}
+  {
+    "name": "Sam",
+    "current": "Evening digest + weekly review",
+    "next": "Morning digest (Mon week ahead)",
+    "eta": "Mon 7 Dec 07:45"
+  },
+  {
+    "name": "Nora",
+    "current": "Bot Status tidy done",
+    "next": "Next daily tidy",
+    "eta": "Tue 8 Dec 06:45"
+  },
+  {
+    "name": "Adam",
+    "current": "Weekly admin report sent to Sam",
+    "next": "Daily admin note for Sam",
+    "eta": "Mon 7 Dec 07:38"
+  },
+  {
+    "name": "Conner",
+    "current": "Sunday input sent to Sam",
+    "next": "Monday rhythm",
+    "eta": "—"
+  },
+  {
+    "name": "Mia",
+    "current": "Midday urgent mail sweep set up",
+    "next": "Mail morning run 07:30",
+    "eta": "Mon 7 Dec 07:30"
+  },
+  {
+    "name": "Chase",
+    "current": "Waiting for phone to reconnect (catch-up partial)",
+    "next": "Full calendar check 6–13 Dec + Sport queue",
+    "eta": "When phone reconnects"
+  },
+  {
+    "name": "Fiona",
+    "current": "None (iCloud signed out)",
+    "next": "Daily attachment filing 18:07",
+    "eta": "Today 18:07"
+  },
+  {
+    "name": "Faye",
+    "current": "None",
+    "next": "Bill due reminders",
+    "eta": "Mon 7 Dec 07:00"
+  },
+  {
+    "name": "Ben",
+    "current": "None",
+    "next": "Weekly economy watch",
+    "eta": "Mon 7 Dec 07:00"
+  },
+  {
+    "name": "Finn",
+    "current": "Ease-back block set up (7–20 Dec)",
+    "next": "Mon ease-back lower brief to Sam",
+    "eta": "Mon 7 Dec 12:03"
+  },
+  {
+    "name": "Steve",
+    "current": "Evening results sent to Sam",
+    "next": "Monday morning pack for Sam",
+    "eta": "Mon 07:30"
+  }
 ]
