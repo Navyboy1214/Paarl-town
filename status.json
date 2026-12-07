@@ -7,8 +7,8 @@
   },
   {
     "name": "Nora",
-    "current": "Bot Status tidy done",
-    "next": "Next daily tidy",
+    "current": "Weekly Notion review done",
+    "next": "Daily Bot Status tidy",
     "eta": "Tue 8 Dec 06:45"
   },
   {
@@ -25,9 +25,9 @@
   },
   {
     "name": "Mia",
-    "current": "Midday urgent mail sweep set up",
-    "next": "Mail morning run 07:30",
-    "eta": "Mon 7 Dec 07:30"
+    "current": "Mail morning run 7 Dec",
+    "next": "Mail midday urgent sweep 13:00",
+    "eta": "Mon 7 Dec 13:00"
   },
   {
     "name": "Chase",
@@ -44,14 +44,14 @@
   {
     "name": "Faye",
     "current": "None",
-    "next": "Bill due reminders",
-    "eta": "Mon 7 Dec 07:00"
+    "next": "Daily money note (~21:00)",
+    "eta": "Mon 7 Dec 21:00"
   },
   {
     "name": "Ben",
     "current": "None",
-    "next": "Weekly economy watch",
-    "eta": "Mon 7 Dec 07:00"
+    "next": "Weekly business & tax note",
+    "eta": "Sun 13 Dec 18:00"
   },
   {
     "name": "Finn",
@@ -61,8 +61,8 @@
   },
   {
     "name": "Steve",
-    "current": "Evening results sent to Sam",
-    "next": "Monday morning pack for Sam",
-    "eta": "Mon 07:30"
+    "current": "Mon 7 Dec morning pack sent",
+    "next": "3rd ODI toss check 12:10",
+    "eta": "Today 12:10"
   }
 ]
