@@ -1,21 +1,21 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest + weekly review",
-    "next": "Morning digest (Mon week ahead)",
-    "eta": "Mon 7 Dec 07:45"
+    "current": "Evening digest Mon 7 Dec",
+    "next": "Morning digest Tue 8 Dec",
+    "eta": "Tue 8 Dec 07:45"
   },
   {
     "name": "Nora",
-    "current": "Weekly Notion review done",
-    "next": "Daily Bot Status tidy",
-    "eta": "Tue 8 Dec 06:45"
+    "current": "Bot Status tidy done",
+    "next": "Next daily tidy",
+    "eta": "Wed 9 Dec 06:45"
   },
   {
     "name": "Adam",
-    "current": "Weekly admin report sent to Sam",
+    "current": "Daily admin report sent to Sam",
     "next": "Daily admin note for Sam",
-    "eta": "Mon 7 Dec 07:38"
+    "eta": "Tue 8 Dec 07:38"
   },
   {
     "name": "Conner",
@@ -25,21 +25,21 @@
   },
   {
     "name": "Mia",
-    "current": "Mail morning run 7 Dec",
-    "next": "Mail midday urgent sweep 13:00",
-    "eta": "Mon 7 Dec 13:00"
+    "current": "Afternoon mail run 7 Dec",
+    "next": "Mail morning run 07:30",
+    "eta": "Tue 8 Dec 07:30"
   },
   {
     "name": "Chase",
-    "current": "Waiting for phone to reconnect (catch-up partial)",
-    "next": "Full calendar check 6–13 Dec + Sport queue",
-    "eta": "When phone reconnects"
+    "current": "Calendar catch-up done (2 events added), sent to Adam",
+    "next": "Google Calendar move plan for Sam",
+    "eta": "n/a"
   },
   {
     "name": "Fiona",
-    "current": "None (iCloud signed out)",
-    "next": "Daily attachment filing 18:07",
-    "eta": "Today 18:07"
+    "current": "Daily filing: nothing new",
+    "next": "Daily attachment filing 18:07 (8 Dec)",
+    "eta": "Tomorrow 18:07"
   },
   {
     "name": "Faye",
@@ -55,14 +55,14 @@
   },
   {
     "name": "Finn",
-    "current": "Ease-back block set up (7–20 Dec)",
-    "next": "Mon ease-back lower brief to Sam",
-    "eta": "Mon 7 Dec 12:03"
+    "current": "None",
+    "next": "Tue ease-back upper brief to Sam",
+    "eta": "Tue 8 Dec 12:03"
   },
   {
     "name": "Steve",
-    "current": "Mon 7 Dec morning pack sent",
-    "next": "3rd ODI toss check 12:10",
-    "eta": "Today 12:10"
+    "current": "Evening results sent to Sam",
+    "next": "Morning pack for Sam",
+    "eta": "Tue 07:30"
   }
 ]
