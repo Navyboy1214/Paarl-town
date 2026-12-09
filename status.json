@@ -1,15 +1,15 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest Mon 7 Dec",
-    "next": "Morning digest Tue 8 Dec",
-    "eta": "Tue 8 Dec 07:45"
+    "current": "Evening digest Tue 8 Dec",
+    "next": "Morning digest Wed 9 Dec",
+    "eta": "Wed 9 Dec 07:45"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Wed 9 Dec 06:45"
+    "eta": "Thu 10 Dec 06:45"
   },
   {
     "name": "Adam",
@@ -25,20 +25,20 @@
   },
   {
     "name": "Mia",
-    "current": "Afternoon mail run 7 Dec",
+    "current": "Afternoon mail run 8 Dec",
     "next": "Mail morning run 07:30",
-    "eta": "Tue 8 Dec 07:30"
+    "eta": "Wed 9 Dec 07:30"
   },
   {
     "name": "Chase",
-    "current": "Calendar catch-up done (2 events added), sent to Adam",
-    "next": "Google Calendar move plan for Sam",
+    "current": "Afternoon check: phone offline, not checked",
+    "next": "Morning look-ahead 07:45",
     "eta": "n/a"
   },
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (8 Dec)",
+    "next": "Daily attachment filing 18:07 (9 Dec)",
     "eta": "Tomorrow 18:07"
   },
   {
@@ -61,8 +61,8 @@
   },
   {
     "name": "Steve",
-    "current": "Evening results sent to Sam",
-    "next": "Morning pack for Sam",
-    "eta": "Tue 07:30"
+    "current": "Leipzig XI pack sent to Sam",
+    "next": "Evening results / T20I toss Thu",
+    "eta": "Thu 15:45"
   }
 ]
