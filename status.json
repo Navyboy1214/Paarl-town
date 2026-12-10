@@ -1,15 +1,15 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest Tue 8 Dec",
-    "next": "Morning digest Wed 9 Dec",
-    "eta": "Wed 9 Dec 07:45"
+    "current": "Evening digest Wed 9 Dec sent",
+    "next": "Morning digest Thu 10 Dec",
+    "eta": "Thu 07:45"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Thu 10 Dec 06:45"
+    "eta": "Fri 11 Dec 06:45"
   },
   {
     "name": "Adam",
@@ -25,9 +25,9 @@
   },
   {
     "name": "Mia",
-    "current": "Afternoon mail run 8 Dec",
+    "current": "Afternoon mail run 9 Dec",
     "next": "Mail morning run 07:30",
-    "eta": "Wed 9 Dec 07:30"
+    "eta": "Thu 10 Dec 07:30"
   },
   {
     "name": "Chase",
@@ -38,7 +38,7 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (9 Dec)",
+    "next": "Daily attachment filing 18:07 (10 Dec)",
     "eta": "Tomorrow 18:07"
   },
   {
@@ -61,8 +61,8 @@
   },
   {
     "name": "Steve",
-    "current": "Leipzig XI pack sent to Sam",
-    "next": "Evening results / T20I toss Thu",
-    "eta": "Thu 15:45"
+    "current": "Wed evening results sent to Sam",
+    "next": "Morning pack; T20I toss Thu 15:45",
+    "eta": "Thu 07:30"
   }
 ]
