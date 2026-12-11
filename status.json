@@ -1,21 +1,21 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest Wed 9 Dec sent",
-    "next": "Morning digest Thu 10 Dec",
-    "eta": "Thu 07:45"
+    "current": "Evening digest Thu 10 Dec sent",
+    "next": "Morning digest Fri 11 Dec",
+    "eta": "Fri 07:45"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Fri 11 Dec 06:45"
+    "eta": "Sat 12 Dec 06:45"
   },
   {
     "name": "Adam",
-    "current": "Daily admin report sent to Sam",
+    "current": "Daily admin report Thu 10 Dec sent to Sam",
     "next": "Daily admin note for Sam",
-    "eta": "Tue 8 Dec 07:38"
+    "eta": "Fri 11 Dec 07:38"
   },
   {
     "name": "Conner",
@@ -31,8 +31,8 @@
   },
   {
     "name": "Chase",
-    "current": "Afternoon check: phone offline, not checked",
-    "next": "Morning look-ahead 07:45",
+    "current": "Morning look-ahead: phone offline, not checked",
+    "next": "Afternoon check 17:00",
     "eta": "n/a"
   },
   {
@@ -55,14 +55,14 @@
   },
   {
     "name": "Finn",
-    "current": "None",
-    "next": "Tue ease-back upper brief to Sam",
-    "eta": "Tue 8 Dec 12:03"
+    "current": "Fat-loss plan page built",
+    "next": "Thu brief to Sam",
+    "eta": "Today 12:03"
   },
   {
     "name": "Steve",
-    "current": "Wed evening results sent to Sam",
-    "next": "Morning pack; T20I toss Thu 15:45",
-    "eta": "Thu 07:30"
+    "current": "Thu evening results sent to Sam",
+    "next": "Morning pack; 2nd T20I start check Fri",
+    "eta": "Fri 07:30"
   }
 ]
