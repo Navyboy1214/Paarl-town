@@ -1,21 +1,21 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest Thu 10 Dec sent",
-    "next": "Morning digest Fri 11 Dec",
-    "eta": "Fri 07:45"
+    "current": "Evening digest Fri 11 Dec",
+    "next": "Morning digest Sat 12 Dec",
+    "eta": "Sat 07:45"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Sat 12 Dec 06:45"
+    "eta": "Sun 13 Dec 06:45"
   },
   {
     "name": "Adam",
-    "current": "Daily admin report Thu 10 Dec sent to Sam",
-    "next": "Daily admin note for Sam",
-    "eta": "Fri 11 Dec 07:38"
+    "current": "Daily admin report Fri 11 Dec sent to Sam",
+    "next": "Weekly admin report to Sam",
+    "eta": "Sun 13 Dec 18:57"
   },
   {
     "name": "Conner",
@@ -25,20 +25,20 @@
   },
   {
     "name": "Mia",
-    "current": "Afternoon mail run 9 Dec",
+    "current": "Mail afternoon run Fri 11 Dec finished, report sent to Adam",
     "next": "Mail morning run 07:30",
-    "eta": "Thu 10 Dec 07:30"
+    "eta": "Sat 12 Dec 07:30"
   },
   {
     "name": "Chase",
-    "current": "Morning look-ahead: phone offline, not checked",
-    "next": "Afternoon check 17:00",
+    "current": "Afternoon check: phone offline, not checked",
+    "next": "Morning look-ahead 07:45",
     "eta": "n/a"
   },
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (10 Dec)",
+    "next": "Daily attachment filing 18:07",
     "eta": "Tomorrow 18:07"
   },
   {
@@ -55,14 +55,14 @@
   },
   {
     "name": "Finn",
-    "current": "Fat-loss plan page built",
-    "next": "Thu brief to Sam",
-    "eta": "Today 12:03"
+    "current": "Fri 11 Dec brief (posterior + pull) ready for Sam",
+    "next": "Sat 12 Dec brief (upper B + conditioning)",
+    "eta": "Sat 12:00"
   },
   {
     "name": "Steve",
-    "current": "Thu evening results sent to Sam",
-    "next": "Morning pack; 2nd T20I start check Fri",
-    "eta": "Fri 07:30"
+    "current": "Fri morning pack sent to Sam",
+    "next": "Evening results; 2nd T20I toss Sat",
+    "eta": "Today 20:30"
   }
 ]
