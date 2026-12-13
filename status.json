@@ -1,19 +1,19 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest Fri 11 Dec",
-    "next": "Morning digest Sat 12 Dec",
-    "eta": "Sat 07:45"
+    "current": "Evening digest Sat 12 Dec sent",
+    "next": "Morning digest Sun 13 Dec 07:45",
+    "eta": "Sun 07:45"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Sun 13 Dec 06:45"
+    "eta": "Mon 14 Dec 06:45"
   },
   {
     "name": "Adam",
-    "current": "Daily admin report Fri 11 Dec sent to Sam",
+    "current": "Daily admin report Sat 12 Dec sent to Sam",
     "next": "Weekly admin report to Sam",
     "eta": "Sun 13 Dec 18:57"
   },
@@ -25,14 +25,14 @@
   },
   {
     "name": "Mia",
-    "current": "Mail afternoon run Fri 11 Dec finished, report sent to Adam",
-    "next": "Mail morning run 07:30",
-    "eta": "Sat 12 Dec 07:30"
+    "current": "Mail afternoon run Sat 12 Dec finished, report sent to Adam",
+    "next": "Mail morning run Sun 13 Dec 07:30",
+    "eta": "Sun 13 Dec 07:30"
   },
   {
     "name": "Chase",
     "current": "Afternoon check: phone offline, not checked",
-    "next": "Morning look-ahead 07:45",
+    "next": "Sunday morning look-ahead 07:45",
     "eta": "n/a"
   },
   {
@@ -61,8 +61,8 @@
   },
   {
     "name": "Steve",
-    "current": "Fri morning pack sent to Sam",
-    "next": "Evening results; 2nd T20I toss Sat",
-    "eta": "Today 20:30"
+    "current": "Sharks 48-14 FT sent to Sam",
+    "next": "Sun morning pack by 07:30",
+    "eta": "Sun 07:30"
   }
 ]
