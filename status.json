@@ -1,57 +1,15 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest Sat 12 Dec sent",
-    "next": "Morning digest Sun 13 Dec 07:45",
-    "eta": "Sun 07:45"
-  },
-  {
-    "name": "Nora",
-    "current": "Bot Status tidy done",
-    "next": "Next daily tidy",
-    "eta": "Mon 14 Dec 06:45"
-  },
-  {
-    "name": "Adam",
-    "current": "Daily admin report Sat 12 Dec sent to Sam",
-    "next": "Weekly admin report to Sam",
-    "eta": "Sun 13 Dec 18:57"
-  },
-  {
-    "name": "Conner",
-    "current": "Sunday input sent to Sam",
-    "next": "Monday rhythm",
-    "eta": "—"
-  },
-  {
-    "name": "Mia",
-    "current": "Mail afternoon run Sat 12 Dec finished, report sent to Adam",
-    "next": "Mail morning run Sun 13 Dec 07:30",
-    "eta": "Sun 13 Dec 07:30"
+    "current": "Evening digest Sun 13 Dec + weekly review sent",
+    "next": "Morning digest Mon 14 Dec 07:45 (week ahead)",
+    "eta": "Mon 07:45"
   },
   {
     "name": "Chase",
     "current": "Afternoon check: phone offline, not checked",
-    "next": "Sunday morning look-ahead 07:45",
+    "next": "Sunday week-ahead 18:15",
     "eta": "n/a"
-  },
-  {
-    "name": "Fiona",
-    "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07",
-    "eta": "Tomorrow 18:07"
-  },
-  {
-    "name": "Faye",
-    "current": "None",
-    "next": "Daily money note (~21:00)",
-    "eta": "Mon 7 Dec 21:00"
-  },
-  {
-    "name": "Ben",
-    "current": "None",
-    "next": "Weekly business & tax note",
-    "eta": "Sun 13 Dec 18:00"
   },
   {
     "name": "Finn",
@@ -60,9 +18,51 @@
     "eta": "Sat 12:00"
   },
   {
+    "name": "Adam",
+    "current": "Weekly admin report Sun 13 Dec sent to Sam",
+    "next": "Daily admin note for Sam",
+    "eta": "Mon 14 Dec 07:38"
+  },
+  {
+    "name": "Conner",
+    "current": "Sunday input sent to Sam",
+    "next": "Monday rhythm",
+    "eta": "—"
+  },
+  {
     "name": "Steve",
-    "current": "Sharks 48-14 FT sent to Sam",
-    "next": "Sun morning pack by 07:30",
-    "eta": "Sun 07:30"
+    "current": "Palace 2-1 United full time sent to Sam",
+    "next": "Mon morning pack 07:30",
+    "eta": "07:30 Barcelona"
+  },
+  {
+    "name": "Ben",
+    "current": "Weekly business & tax note sent to Conner",
+    "next": "Economy watch Mon 14 Dec",
+    "eta": "Mon 07:00"
+  },
+  {
+    "name": "Faye",
+    "current": "None",
+    "next": "Daily money note (~21:00)",
+    "eta": "Mon 7 Dec 21:00"
+  },
+  {
+    "name": "Mia",
+    "current": "Mail afternoon run + open-items list sent",
+    "next": "Mail morning run Mon 14 Dec 07:30",
+    "eta": "Mon 14 Dec 07:30"
+  },
+  {
+    "name": "Fiona",
+    "current": "Google Drive: 40 renames done (Corne approved)",
+    "next": "Daily attachment filing 18:07 (14 Dec)",
+    "eta": "Mon 14 Dec 18:07"
+  },
+  {
+    "name": "Nora",
+    "current": "Bot Status tidy done",
+    "next": "Next daily tidy",
+    "eta": "Tue 15 Dec 06:45"
   }
 ]
