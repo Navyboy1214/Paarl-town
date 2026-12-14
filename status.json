@@ -7,8 +7,8 @@
   },
   {
     "name": "Chase",
-    "current": "Afternoon check: phone offline, not checked",
-    "next": "Sunday week-ahead 18:15",
+    "current": "Sport TBC refresh: 2 F1 2027 placeholders updated (Bahrain, Saudi Arabia); Australian Open first ball not officially confirmed, left as placeholder",
+    "next": "Morning look-ahead 07:45",
     "eta": "n/a"
   },
   {
@@ -19,9 +19,9 @@
   },
   {
     "name": "Adam",
-    "current": "Weekly admin report Sun 13 Dec sent to Sam",
-    "next": "Daily admin note for Sam",
-    "eta": "Mon 14 Dec 07:38"
+    "current": "Morning items Mon 14 Dec sent to Sam: Burgess deadline today, ExpressVPN check, Drive renames",
+    "next": "Daily admin report for Sam",
+    "eta": "Mon 14 Dec 20:47"
   },
   {
     "name": "Conner",
@@ -31,27 +31,27 @@
   },
   {
     "name": "Steve",
-    "current": "Palace 2-1 United full time sent to Sam",
-    "next": "Mon morning pack 07:30",
-    "eta": "07:30 Barcelona"
+    "current": "Mon morning pack sent to Sam",
+    "next": "Evening results 20:30",
+    "eta": "20:30 Barcelona"
   },
   {
     "name": "Ben",
-    "current": "Weekly business & tax note sent to Conner",
-    "next": "Economy watch Mon 14 Dec",
-    "eta": "Mon 07:00"
+    "current": "Economy note done, delivered",
+    "next": "Next weekly economy watch (Mon 21 Dec)",
+    "eta": "Mon 21 Dec"
   },
   {
     "name": "Faye",
     "current": "None",
-    "next": "Daily money note (~21:00)",
+    "next": "Daily money note (\\~21:00)",
     "eta": "Mon 7 Dec 21:00"
   },
   {
     "name": "Mia",
-    "current": "Mail afternoon run + open-items list sent",
-    "next": "Mail morning run Mon 14 Dec 07:30",
-    "eta": "Mon 14 Dec 07:30"
+    "current": "Mail morning run Mon 14 Dec finished, report and deadline-day raise sent to Adam",
+    "next": "Midday urgent mail sweep 13:00",
+    "eta": "Mon 14 Dec 13:00"
   },
   {
     "name": "Fiona",
@@ -61,8 +61,8 @@
   },
   {
     "name": "Nora",
-    "current": "Bot Status tidy done",
-    "next": "Next daily tidy",
+    "current": "Weekly Notion review done (Mon 14 Dec)",
+    "next": "Daily Bot Status tidy",
     "eta": "Tue 15 Dec 06:45"
   }
 ]
