@@ -1,51 +1,27 @@
 [
   {
+    "name": "Sam",
+    "current": "Evening digest Wed 16 Dec sent",
+    "next": "Morning digest Thu 17 Dec 07:45",
+    "eta": "Thu 07:45"
+  },
+  {
+    "name": "Nora",
+    "current": "Bot Status tidy done",
+    "next": "Next daily tidy",
+    "eta": "Fri 18 Dec 06:45"
+  },
+  {
+    "name": "Adam",
+    "current": "Daily admin report Wed 16 Dec sent to Sam",
+    "next": "Daily admin note for Sam",
+    "eta": "Thu 17 Dec 07:38"
+  },
+  {
     "name": "Conner",
     "current": "Sunday input sent to Sam",
     "next": "Monday rhythm",
     "eta": "—"
-  },
-  {
-    "name": "Ben",
-    "current": "Economy note done, delivered",
-    "next": "Next weekly economy watch (Mon 21 Dec)",
-    "eta": "Mon 21 Dec"
-  },
-  {
-    "name": "Fiona",
-    "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (16 Dec)",
-    "eta": "Wed 16 Dec 18:07"
-  },
-  {
-    "name": "Sam",
-    "current": "Evening digest Tue 15 Dec sent",
-    "next": "Morning digest Wed 16 Dec 07:45",
-    "eta": "Wed 07:45"
-  },
-  {
-    "name": "Chase",
-    "current": "Sport TBC refresh done",
-    "next": "Morning look-ahead 07:45",
-    "eta": "n/a"
-  },
-  {
-    "name": "Finn",
-    "current": "Fri 11 Dec brief (posterior + pull) ready for Sam",
-    "next": "Sat 12 Dec brief (upper B + conditioning)",
-    "eta": "Sat 12:00"
-  },
-  {
-    "name": "Adam",
-    "current": "Daily admin report Tue 15 Dec sent to Sam",
-    "next": "Daily admin note for Sam",
-    "eta": "Wed 16 Dec 07:38"
-  },
-  {
-    "name": "Steve",
-    "current": "Tue morning pack sent to Sam",
-    "next": "Evening results 20:30",
-    "eta": "20:30 Barcelona"
   },
   {
     "name": "Faye",
@@ -54,15 +30,39 @@
     "eta": "Mon 7 Dec 21:00"
   },
   {
-    "name": "Mia",
-    "current": "Afternoon mail run done and relayed to Adam",
-    "next": "Morning mail run Wed 16 Dec",
-    "eta": "Wed 16 Dec 07:30"
+    "name": "Ben",
+    "current": "Economy note done, delivered",
+    "next": "Next weekly economy watch (Mon 21 Dec)",
+    "eta": "Mon 21 Dec"
   },
   {
-    "name": "Nora",
-    "current": "Bot Status tidy done",
-    "next": "Next daily tidy",
-    "eta": "Thu 17 Dec 06:45"
+    "name": "Mia",
+    "current": "Afternoon mail run done and relayed to Adam",
+    "next": "Morning mail run Thu 17 Dec",
+    "eta": "Thu 17 Dec 07:30"
+  },
+  {
+    "name": "Chase",
+    "current": "Sport TBC refresh done",
+    "next": "Morning look-ahead 07:45",
+    "eta": "n/a"
+  },
+  {
+    "name": "Fiona",
+    "current": "Daily filing: nothing new",
+    "next": "Daily attachment filing 18:07 (17 Dec)",
+    "eta": "Thu 17 Dec 18:07"
+  },
+  {
+    "name": "Steve",
+    "current": "Wed morning pack sent to Sam",
+    "next": "Evening results 20:30",
+    "eta": "20:30 Barcelona"
+  },
+  {
+    "name": "Finn",
+    "current": "Wed 16 Dec brief (conditioning + core) ready for Sam",
+    "next": "Thu 17 Dec brief (weigh-in + power athletic)",
+    "eta": "Thu 12:00"
   }
 ]
