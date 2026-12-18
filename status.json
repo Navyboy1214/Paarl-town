@@ -1,21 +1,21 @@
 [
   {
     "name": "Sam",
-    "current": "Evening digest Wed 16 Dec sent",
-    "next": "Morning digest Thu 17 Dec 07:45",
-    "eta": "Thu 07:45"
+    "current": "Evening digest Thu 17 Dec",
+    "next": "Morning digest Fri 18 Dec 07:45",
+    "eta": "Fri 07:45"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Fri 18 Dec 06:45"
+    "eta": "Sat 19 Dec 06:45"
   },
   {
     "name": "Adam",
-    "current": "Daily admin report Wed 16 Dec sent to Sam",
+    "current": "Daily admin report Thu 17 Dec sent to Sam",
     "next": "Daily admin note for Sam",
-    "eta": "Thu 17 Dec 07:38"
+    "eta": "Fri 18 Dec 07:38"
   },
   {
     "name": "Conner",
@@ -26,7 +26,7 @@
   {
     "name": "Faye",
     "current": "None",
-    "next": "Daily money note (\\~21:00)",
+    "next": "Daily money note (~21:00)",
     "eta": "Mon 7 Dec 21:00"
   },
   {
@@ -38,31 +38,31 @@
   {
     "name": "Mia",
     "current": "Afternoon mail run done and relayed to Adam",
-    "next": "Morning mail run Thu 17 Dec",
-    "eta": "Thu 17 Dec 07:30"
+    "next": "Morning mail run Fri 18 Dec",
+    "eta": "Fri 18 Dec 07:30"
   },
   {
     "name": "Chase",
-    "current": "Sport TBC refresh done",
-    "next": "Morning look-ahead 07:45",
+    "current": "Morning look-ahead Thu 17 Dec done",
+    "next": "Afternoon check 17:00",
     "eta": "n/a"
   },
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (17 Dec)",
-    "eta": "Thu 17 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (18 Dec)",
+    "eta": "Fri 18 Dec 18:07"
   },
   {
     "name": "Steve",
-    "current": "Wed morning pack sent to Sam",
-    "next": "Evening results 20:30",
-    "eta": "20:30 Barcelona"
+    "current": "Evening results sent to Sam",
+    "next": "Friday morning pack",
+    "eta": "Fri 07:30"
   },
   {
     "name": "Finn",
-    "current": "Wed 16 Dec brief (conditioning + core) ready for Sam",
-    "next": "Thu 17 Dec brief (weigh-in + power athletic)",
-    "eta": "Thu 12:00"
+    "current": "Thu 17 Dec brief (weigh-in + power athletic) ready for Sam",
+    "next": "Fri 18 Dec brief (posterior + pull)",
+    "eta": "Fri 12:00"
   }
 ]
