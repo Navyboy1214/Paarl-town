@@ -14,18 +14,18 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (19 Dec)",
-    "eta": "Sat 19 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (20 Dec)",
+    "eta": "Sun 20 Dec 18:07"
   },
   {
     "name": "Sam",
-    "current": "Evening digest Fri 18 Dec",
-    "next": "Morning digest Sat 19 Dec 07:45",
-    "eta": "Sat 07:45"
+    "current": "Evening digest Sat 19 Dec sent",
+    "next": "Morning digest Sun 20 Dec",
+    "eta": "Sun 07:45"
   },
   {
     "name": "Chase",
-    "current": "Morning look-ahead Fri 18 Dec done",
+    "current": "Morning look-ahead Sat 19 Dec done",
     "next": "Afternoon check 17:00",
     "eta": "n/a"
   },
@@ -37,15 +37,15 @@
   },
   {
     "name": "Adam",
-    "current": "Daily admin report Fri 18 Dec sent to Sam",
-    "next": "Daily admin note for Sam",
-    "eta": "Sat 19 Dec 07:38"
+    "current": "Daily admin report Sat 19 Dec sent to Sam",
+    "next": "Weekly admin report for Sam",
+    "eta": "Sun 20 Dec 18:57"
   },
   {
     "name": "Steve",
-    "current": "Friday evening results sent to Sam",
-    "next": "Saturday morning pack",
-    "eta": "Sat 07:30"
+    "current": "Saturday evening results sent to Sam",
+    "next": "Sunday morning pack, tips summary",
+    "eta": "Sun 07:30"
   },
   {
     "name": "Faye",
@@ -56,13 +56,13 @@
   {
     "name": "Mia",
     "current": "Afternoon mail run done and relayed to Adam",
-    "next": "Morning mail run Sat 19 Dec",
-    "eta": "Sat 19 Dec 07:30"
+    "next": "Morning mail run Sun 20 Dec",
+    "eta": "Sun 20 Dec 07:30"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
-    "next": "Next daily tidy",
-    "eta": "Sun 20 Dec 06:45"
+    "next": "Monday Notion review",
+    "eta": "Mon 21 Dec 06:45"
   }
 ]
