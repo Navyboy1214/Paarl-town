@@ -1,68 +1,68 @@
 [
-  {
-    "name": "Conner",
-    "current": "Sunday input sent to Sam",
-    "next": "Monday rhythm",
-    "eta": "—"
-  },
-  {
-    "name": "Ben",
-    "current": "Economy note done, delivered",
-    "next": "Next weekly economy watch (Mon 21 Dec)",
-    "eta": "Mon 21 Dec"
-  },
-  {
-    "name": "Fiona",
-    "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (20 Dec)",
-    "eta": "Sun 20 Dec 18:07"
-  },
-  {
-    "name": "Sam",
-    "current": "Evening digest Sat 19 Dec sent",
-    "next": "Morning digest Sun 20 Dec",
-    "eta": "Sun 07:45"
-  },
-  {
-    "name": "Chase",
-    "current": "Morning look-ahead Sat 19 Dec done",
-    "next": "Afternoon check 17:00",
-    "eta": "n/a"
-  },
-  {
-    "name": "Finn",
-    "current": "Thu 17 Dec brief (weigh-in + power athletic) ready for Sam",
-    "next": "Fri 18 Dec brief (posterior + pull)",
-    "eta": "Fri 12:00"
-  },
-  {
-    "name": "Adam",
-    "current": "Daily admin report Sat 19 Dec sent to Sam",
-    "next": "Weekly admin report for Sam",
-    "eta": "Sun 20 Dec 18:57"
-  },
-  {
-    "name": "Steve",
-    "current": "Saturday evening results sent to Sam",
-    "next": "Sunday morning pack, tips summary",
-    "eta": "Sun 07:30"
-  },
-  {
-    "name": "Faye",
-    "current": "None",
-    "next": "Daily money note (~21:00)",
-    "eta": "Mon 7 Dec 21:00"
-  },
-  {
-    "name": "Mia",
-    "current": "Afternoon mail run done and relayed to Adam",
-    "next": "Morning mail run Sun 20 Dec",
-    "eta": "Sun 20 Dec 07:30"
-  },
-  {
-    "name": "Nora",
-    "current": "Bot Status tidy done",
-    "next": "Monday Notion review",
-    "eta": "Mon 21 Dec 06:45"
-  }
+ {
+  "name": "Conner",
+  "current": "Sunday input sent to Sam",
+  "next": "Monday rhythm",
+  "eta": "—"
+ },
+ {
+  "name": "Ben",
+  "current": "Weekly tax note sent",
+  "next": "Economy watch Mon 21 Dec",
+  "eta": "Mon 07:00"
+ },
+ {
+  "name": "Fiona",
+  "current": "Daily filing: nothing new",
+  "next": "Daily attachment filing 18:07 (21 Dec)",
+  "eta": "Mon 21 Dec 18:07"
+ },
+ {
+  "name": "Sam",
+  "current": "Weekly team review sent",
+  "next": "Morning digest Mon 21 Dec (+ week ahead)",
+  "eta": "Mon 07:45"
+ },
+ {
+  "name": "Chase",
+  "current": "Weekly calendar digest (21–27 Dec)",
+  "next": "Sport refresh & look-ahead",
+  "eta": "Done"
+ },
+ {
+  "name": "Finn",
+  "current": "Thu brief ready for Sam",
+  "next": "Fri brief",
+  "eta": "Fri 12:00"
+ },
+ {
+  "name": "Adam",
+  "current": "Weekly admin note 20 Dec written for Sam",
+  "next": "Morning admin note Mon 21 Dec 07:38",
+  "eta": "Done"
+ },
+ {
+  "name": "Steve",
+  "current": "Sun evening results sent",
+  "next": "Mon morning pack",
+  "eta": "Mon 07:30 CET"
+ },
+ {
+  "name": "Faye",
+  "current": "None",
+  "next": "Daily money note (\\~21:00)",
+  "eta": "Mon 7 Dec 21:00"
+ },
+ {
+  "name": "Mia",
+  "current": "Weekly open-items list sent",
+  "next": "Morning mail run Mon 21 Dec",
+  "eta": "Mon 21 Dec 07:30"
+ },
+ {
+  "name": "Nora",
+  "current": "Bot Status tidy done",
+  "next": "Next daily tidy",
+  "eta": "Tue 22 Dec 06:45"
+ }
 ]
