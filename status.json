@@ -14,19 +14,19 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (23 Dec)",
-    "eta": "Wed 23 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (24 Dec)",
+    "eta": "Thu 24 Dec 18:07"
   },
   {
     "name": "Sam",
-    "current": "Evening digest Tue 22 Dec",
-    "next": "Morning digest Wed 23 Dec",
-    "eta": "Wed 07:45"
+    "current": "Evening digest Wed 23 Dec sent",
+    "next": "Morning digest Thu 24 Dec",
+    "eta": "Thu 07:45"
   },
   {
     "name": "Chase",
-    "current": "CAL afternoon check (Tue 22 Dec)",
-    "next": "CAL morning look-ahead Wed 07:45 CET",
+    "current": "CAL afternoon check (Wed 23 Dec)",
+    "next": "CAL morning look-ahead Thu 07:45 CET",
     "eta": "Done"
   },
   {
@@ -39,11 +39,11 @@
     "name": "Adam",
     "current": "Daily admin report sent to Sam",
     "next": "Daily admin note for Sam",
-    "eta": "Wed 23 Dec 07:38"
+    "eta": "Thu 24 Dec 07:38"
   },
   {
     "name": "Steve",
-    "current": "Tue morning pack sent",
+    "current": "Wed morning pack sent",
     "next": "Save Boxing Day checks",
     "eta": "25 Dec"
   },
@@ -55,14 +55,14 @@
   },
   {
     "name": "Mia",
-    "current": "Afternoon mail run done and relayed to Adam",
-    "next": "Morning mail run Wed 23 Dec",
-    "eta": "Wed 23 Dec 07:30"
+    "current": "Afternoon mail run done; urgent travel items sent to Sam and Adam, money item to Faye",
+    "next": "Morning mail run Thu 24 Dec",
+    "eta": "Thu 24 Dec 07:30"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Thu 24 Dec 06:45"
+    "eta": "Fri 25 Dec 06:45"
   }
 ]
