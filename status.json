@@ -14,38 +14,38 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (26 Dec)",
-    "eta": "Sat 26 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (27 Dec)",
+    "eta": "Sun 27 Dec 18:07"
   },
   {
     "name": "Sam",
-    "current": "Evening digest Fri 25 Dec sent",
-    "next": "Morning digest Sat 26 Dec",
-    "eta": "Sat 07:45"
+    "current": "Evening digest Sat 26 Dec",
+    "next": "Morning digest Sun 27 Dec",
+    "eta": "Sun 07:45"
   },
   {
     "name": "Chase",
-    "current": "CAL afternoon check (Fri 25 Dec)",
-    "next": "CAL morning look-ahead Sat 07:45 CET",
+    "current": "CAL afternoon check (Sat 26 Dec)",
+    "next": "CAL morning look-ahead Sun 07:45 CET",
     "eta": "Done"
   },
   {
     "name": "Finn",
-    "current": "Fri 25 Dec brief ready for Sam",
-    "next": "Sat brief",
-    "eta": "Sat 12:00"
+    "current": "Sat 26 Dec brief ready for Sam",
+    "next": "Sun 27 Dec rest-day brief",
+    "eta": "Sun 12:00"
   },
   {
     "name": "Adam",
     "current": "Daily admin report sent to Sam",
-    "next": "Daily admin note for Sam",
-    "eta": "Sat 26 Dec 07:38"
+    "next": "Sunday weekly report for Sam",
+    "eta": "Sun 27 Dec weekly"
   },
   {
     "name": "Steve",
-    "current": "Fri evening results: none",
-    "next": "Proteas 2nd Test toss",
-    "eta": "Sat 08:30 CET"
+    "current": "Sat evening results sent",
+    "next": "Man Utd v Forest XI",
+    "eta": "Sun 16:15 CET"
   },
   {
     "name": "Faye",
@@ -56,13 +56,13 @@
   {
     "name": "Mia",
     "current": "Afternoon mail run done and relayed to Adam",
-    "next": "Morning mail run Sat 26 Dec",
-    "eta": "Sat 26 Dec 07:30"
+    "next": "Morning mail run Sun 27 Dec",
+    "eta": "Sun 27 Dec 07:30"
   },
   {
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Sun 27 Dec 06:45"
+    "eta": "Mon 28 Dec 06:45"
   }
 ]
