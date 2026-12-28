@@ -19,14 +19,14 @@
   },
   {
     "name": "Sam",
-    "current": "Evening digest + weekly review Sun 27 Dec",
-    "next": "Morning digest Mon 28 Dec (week ahead)",
-    "eta": "Mon 07:45"
+    "current": "Morning digest Mon 28 Dec",
+    "next": "Evening digest Mon 28 Dec",
+    "eta": "Mon 21:00"
   },
   {
     "name": "Chase",
-    "current": "Weekly calendar digest (28 Dec – 3 Jan)",
-    "next": "Sport TBC refresh and morning look-ahead",
+    "current": "CAL morning look-ahead & Sport TBC refresh (Mon 28 Dec)",
+    "next": "CAL afternoon check today 17:00 CET",
     "eta": "Done"
   },
   {
@@ -61,8 +61,8 @@
   },
   {
     "name": "Nora",
-    "current": "Bot Status tidy done",
-    "next": "Next daily tidy",
+    "current": "Weekly Notion review done",
+    "next": "Daily Bot Status tidy",
     "eta": "Tue 29 Dec 06:45"
   }
 ]
