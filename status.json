@@ -14,8 +14,8 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (28 Dec)",
-    "eta": "Mon 28 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (29 Dec)",
+    "eta": "Tue 29 Dec 18:07"
   },
   {
     "name": "Sam",
@@ -25,39 +25,39 @@
   },
   {
     "name": "Chase",
-    "current": "CAL morning look-ahead & Sport TBC refresh (Mon 28 Dec)",
-    "next": "CAL afternoon check today 17:00 CET",
-    "eta": "Done"
+    "current": "CAL afternoon check — Mon 28 Dec (sent to Adam)",
+    "next": "CAL morning look-ahead (Tue 29 Dec 07:45 CET)",
+    "eta": "Tue 29 Dec 07:45 CET"
   },
   {
     "name": "Finn",
-    "current": "Weekly check-in 21–27 Dec ready for Sam",
-    "next": "Daily workout brief Mon 28 Dec",
-    "eta": "Mon 12:03"
+    "current": "Mon 28 Dec workout brief ready for Sam",
+    "next": "Daily workout brief Tue 29 Dec",
+    "eta": "Tue 12:03"
   },
   {
     "name": "Adam",
-    "current": "Weekly expiry watch (4 14-day flags) sent to Sam",
-    "next": "Morning admin note Mon 28 Dec",
-    "eta": "Mon 28 Dec 07:38"
+    "current": "Daily admin report Mon 28 Dec sent to Sam",
+    "next": "Morning admin note Tue 29 Dec",
+    "eta": "Tue 29 Dec 07:38 Madrid"
   },
   {
     "name": "Steve",
-    "current": "Mon morning pack sent",
-    "next": "Mon evening results",
-    "eta": "Mon 20:30 CET"
+    "current": "Mon evening results sent",
+    "next": "Tue morning pack",
+    "eta": "Tue 07:30 CET"
   },
   {
     "name": "Faye",
     "current": "None",
-    "next": "Daily money note (\\~21:00)",
+    "next": "Daily money note (~21:00)",
     "eta": "Mon 7 Dec 21:00"
   },
   {
     "name": "Mia",
-    "current": "Morning mail run done; deadline-day immigration alert sent to Sam and Adam",
-    "next": "Midday urgent sweep Mon 28 Dec",
-    "eta": "Mon 28 Dec 13:00"
+    "current": "Afternoon mail run done and relayed to Adam and Faye",
+    "next": "Morning mail run Tue 29 Dec",
+    "eta": "Tue 29 Dec 07:30"
   },
   {
     "name": "Nora",
