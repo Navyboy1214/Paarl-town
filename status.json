@@ -19,14 +19,14 @@
   },
   {
     "name": "Sam",
-    "current": "Morning digest Sun 27 Dec",
-    "next": "Evening digest Sun 27 Dec",
-    "eta": "Sun 21:00"
+    "current": "Evening digest + weekly review Sun 27 Dec",
+    "next": "Morning digest Mon 28 Dec (week ahead)",
+    "eta": "Mon 07:45"
   },
   {
     "name": "Chase",
     "current": "Weekly calendar digest (28 Dec – 3 Jan)",
-    "next": "Sport TBC refresh Mon 07:39 CET & morning look-ahead Mon 07:45 CET",
+    "next": "Sport TBC refresh and morning look-ahead",
     "eta": "Done"
   },
   {
@@ -43,19 +43,19 @@
   },
   {
     "name": "Steve",
-    "current": "Man Utd v Forest pack sent",
-    "next": "Sun evening results",
-    "eta": "Sun 20:30 CET"
+    "current": "Sun evening results sent",
+    "next": "Mon morning pack",
+    "eta": "Mon 07:30 CET"
   },
   {
     "name": "Faye",
     "current": "None",
-    "next": "Daily money note (~21:00)",
+    "next": "Daily money note (\\~21:00)",
     "eta": "Mon 7 Dec 21:00"
   },
   {
     "name": "Mia",
-    "current": "Afternoon mail run and weekly open-items list relayed to Adam; money item sent to Faye",
+    "current": "Mail run, open items and money item relayed",
     "next": "Morning mail run Mon 28 Dec",
     "eta": "Mon 28 Dec 07:30"
   },
@@ -63,6 +63,6 @@
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Mon 28 Dec 06:45"
+    "eta": "Tue 29 Dec 06:45"
   }
 ]
