@@ -19,9 +19,9 @@
   },
   {
     "name": "Sam",
-    "current": "Morning digest Mon 28 Dec",
-    "next": "Evening digest Mon 28 Dec",
-    "eta": "Mon 21:00"
+    "current": "Evening digest Mon 28 Dec",
+    "next": "Morning digest Tue 29 Dec",
+    "eta": "Tue 07:45"
   },
   {
     "name": "Chase",
@@ -61,8 +61,8 @@
   },
   {
     "name": "Nora",
-    "current": "Weekly Notion review done",
-    "next": "Daily Bot Status tidy",
-    "eta": "Tue 29 Dec 06:45"
+    "current": "Bot Status tidy done",
+    "next": "Next daily tidy",
+    "eta": "Wed 30 Dec 06:45"
   }
 ]
