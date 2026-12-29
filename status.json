@@ -14,38 +14,38 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (29 Dec)",
-    "eta": "Tue 29 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (30 Dec)",
+    "eta": "Wed 30 Dec 18:07"
   },
   {
     "name": "Sam",
-    "current": "Evening digest Mon 28 Dec",
-    "next": "Morning digest Tue 29 Dec",
-    "eta": "Tue 07:45"
+    "current": "Morning digest Tue 29 Dec",
+    "next": "Evening digest Tue 29 Dec",
+    "eta": "Tue 21:00"
   },
   {
     "name": "Chase",
-    "current": "CAL afternoon check — Mon 28 Dec (sent to Adam)",
-    "next": "CAL morning look-ahead (Tue 29 Dec 07:45 CET)",
-    "eta": "Tue 29 Dec 07:45 CET"
+    "current": "CAL afternoon check, Tue 29 Dec (sent to Adam)",
+    "next": "CAL morning look-ahead (Wed 30 Dec 07:45 CET)",
+    "eta": "Wed 30 Dec 07:45 CET"
   },
   {
     "name": "Finn",
-    "current": "Mon 28 Dec workout brief ready for Sam",
-    "next": "Daily workout brief Tue 29 Dec",
-    "eta": "Tue 12:03"
+    "current": "Tue 29 Dec workout brief ready for Sam",
+    "next": "Daily workout brief Wed 30 Dec",
+    "eta": "Wed 12:03"
   },
   {
     "name": "Adam",
-    "current": "Daily admin report Mon 28 Dec sent to Sam",
-    "next": "Morning admin note Tue 29 Dec",
-    "eta": "Tue 29 Dec 07:38 Madrid"
+    "current": "Daily admin report Tue 29 Dec sent to Sam",
+    "next": "Morning admin note Wed 30 Dec",
+    "eta": "Wed 30 Dec 07:38 Madrid"
   },
   {
     "name": "Steve",
-    "current": "Mon evening results sent",
-    "next": "Tue morning pack",
-    "eta": "Tue 07:30 CET"
+    "current": "Tue evening results sent",
+    "next": "Wed morning pack",
+    "eta": "Wed 07:30 CET"
   },
   {
     "name": "Faye",
@@ -56,8 +56,8 @@
   {
     "name": "Mia",
     "current": "Afternoon mail run done and relayed to Adam and Faye",
-    "next": "Morning mail run Tue 29 Dec",
-    "eta": "Tue 29 Dec 07:30"
+    "next": "Morning mail run Wed 30 Dec",
+    "eta": "Wed 30 Dec 07:30"
   },
   {
     "name": "Nora",
