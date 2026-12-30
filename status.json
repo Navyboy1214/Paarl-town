@@ -14,38 +14,38 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (30 Dec)",
-    "eta": "Wed 30 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (31 Dec)",
+    "eta": "Thu 31 Dec 18:07"
   },
   {
     "name": "Sam",
-    "current": "Evening digest Tue 29 Dec",
-    "next": "Morning digest Wed 30 Dec",
-    "eta": "Wed 07:45"
+    "current": "Morning digest Wed 30 Dec",
+    "next": "Evening digest Wed 30 Dec",
+    "eta": "Wed 21:00"
   },
   {
     "name": "Chase",
-    "current": "CAL afternoon check, Tue 29 Dec (sent to Adam)",
-    "next": "CAL morning look-ahead (Wed 30 Dec 07:45 CET)",
-    "eta": "Wed 30 Dec 07:45 CET"
+    "current": "CAL afternoon check, Wed 30 Dec (sent to Adam)",
+    "next": "CAL morning look-ahead (Thu 31 Dec 07:45 CET)",
+    "eta": "Thu 31 Dec 07:45 CET"
   },
   {
     "name": "Finn",
-    "current": "Tue 29 Dec workout brief ready for Sam",
-    "next": "Daily workout brief Wed 30 Dec",
-    "eta": "Wed 12:03"
+    "current": "Wed 30 Dec workout brief ready for Sam",
+    "next": "Evening Garmin check Wed 30 Dec",
+    "eta": "Wed 20:37"
   },
   {
     "name": "Adam",
-    "current": "Daily admin report Tue 29 Dec sent to Sam",
-    "next": "Morning admin note Wed 30 Dec",
-    "eta": "Wed 30 Dec 07:38 Madrid"
+    "current": "Daily admin report Wed 30 Dec sent to Sam",
+    "next": "Morning admin note Thu 31 Dec",
+    "eta": "Thu 31 Dec 07:38 Madrid"
   },
   {
     "name": "Steve",
-    "current": "Tue evening results sent",
-    "next": "Wed morning pack",
-    "eta": "Wed 07:30 CET"
+    "current": "Evening check: no results yet",
+    "next": "Thu morning pack, settle Sunderland tips",
+    "eta": "Thu 07:30 CET"
   },
   {
     "name": "Faye",
@@ -56,8 +56,8 @@
   {
     "name": "Mia",
     "current": "Afternoon mail run done and relayed to Adam and Faye",
-    "next": "Morning mail run Wed 30 Dec",
-    "eta": "Wed 30 Dec 07:30"
+    "next": "Morning mail run Thu 31 Dec",
+    "eta": "Thu 31 Dec 07:30"
   },
   {
     "name": "Nora",
