@@ -19,9 +19,9 @@
   },
   {
     "name": "Sam",
-    "current": "Morning digest Tue 29 Dec",
-    "next": "Evening digest Tue 29 Dec",
-    "eta": "Tue 21:00"
+    "current": "Evening digest Tue 29 Dec",
+    "next": "Morning digest Wed 30 Dec",
+    "eta": "Wed 07:45"
   },
   {
     "name": "Chase",
@@ -63,6 +63,6 @@
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Wed 30 Dec 06:45"
+    "eta": "Thu 31 Dec 06:45"
   }
 ]
