@@ -14,50 +14,50 @@
   {
     "name": "Fiona",
     "current": "Daily filing: nothing new",
-    "next": "Daily attachment filing 18:07 (31 Dec)",
-    "eta": "Thu 31 Dec 18:07"
+    "next": "Daily attachment filing 18:07 (1 Jan)",
+    "eta": "Fri 1 Jan 18:07"
   },
   {
     "name": "Sam",
-    "current": "Evening digest Wed 30 Dec",
-    "next": "Morning digest Thu 31 Dec",
-    "eta": "Thu 07:45"
+    "current": "Morning digest Thu 31 Dec",
+    "next": "Evening digest Thu 31 Dec",
+    "eta": "Thu 21:00"
   },
   {
     "name": "Chase",
-    "current": "CAL afternoon check, Wed 30 Dec (sent to Adam)",
-    "next": "CAL morning look-ahead (Thu 31 Dec 07:45 CET)",
-    "eta": "Thu 31 Dec 07:45 CET"
+    "current": "CAL afternoon check, Thu 31 Dec (sent to Adam)",
+    "next": "CAL morning look-ahead (Fri 1 Jan 07:45 CET)",
+    "eta": "Fri 1 Jan 07:45 CET"
   },
   {
     "name": "Finn",
-    "current": "Wed 30 Dec workout brief ready for Sam",
-    "next": "Evening Garmin check Wed 30 Dec",
-    "eta": "Wed 20:37"
+    "current": "Thu 31 Dec workout brief ready for Sam",
+    "next": "Evening Garmin check Thu 31 Dec",
+    "eta": "Thu 12:20"
   },
   {
     "name": "Adam",
-    "current": "Daily admin report Wed 30 Dec sent to Sam",
-    "next": "Morning admin note Thu 31 Dec",
-    "eta": "Thu 31 Dec 07:38 Madrid"
+    "current": "Daily admin report Thu 31 Dec sent to Sam",
+    "next": "Morning admin note Fri 1 Jan",
+    "eta": "Fri 1 Jan 07:38 Madrid"
   },
   {
     "name": "Steve",
-    "current": "Evening check: no results yet",
-    "next": "Thu morning pack, settle Sunderland tips",
-    "eta": "Thu 07:30 CET"
+    "current": "URC packs sent",
+    "next": "Fri morning pack",
+    "eta": "Fri 07:30 CET"
   },
   {
     "name": "Faye",
-    "current": "None",
-    "next": "Daily money note (~21:00)",
-    "eta": "Mon 7 Dec 21:00"
+    "current": "Daily money note finished",
+    "next": "Monthly finance review",
+    "eta": ""
   },
   {
     "name": "Mia",
-    "current": "Afternoon mail run done and relayed to Adam and Faye",
-    "next": "Morning mail run Thu 31 Dec",
-    "eta": "Thu 31 Dec 07:30"
+    "current": "Afternoon mail run done and relayed to Adam, with today's Hours of Rest deadline",
+    "next": "Morning mail run Fri 1 Jan",
+    "eta": "Fri 1 Jan 07:30"
   },
   {
     "name": "Nora",
