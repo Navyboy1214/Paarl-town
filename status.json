@@ -19,9 +19,9 @@
   },
   {
     "name": "Sam",
-    "current": "Morning digest Fri 1 Jan",
-    "next": "Evening digest Fri 1 Jan",
-    "eta": "Fri 21:00"
+    "current": "Evening digest Fri 1 Jan sent",
+    "next": "Morning digest Sat 2 Jan",
+    "eta": "Sat 07:45 Madrid"
   },
   {
     "name": "Chase",
@@ -49,7 +49,7 @@
   },
   {
     "name": "Faye",
-    "current": "December monthly review finished",
+    "current": "Daily money note finished",
     "next": "Daily money note",
     "eta": ""
   },
@@ -63,6 +63,6 @@
     "name": "Nora",
     "current": "Bot Status tidy done",
     "next": "Next daily tidy",
-    "eta": "Sat 2 Jan 06:45"
+    "eta": "Sun 3 Jan 06:45"
   }
 ]
